@@ -1,5 +1,5 @@
 {
-    "FECHA": "25-11-2026",
+    "FECHA": "03-12-2026",
     "Peipo": {
         "1": {
             "nombre_articulo": "PAPA COMUN X 450",
@@ -141,87 +141,87 @@
     "Emezeta": {
         "3": {
             "nombre_articulo": "CRUDO EMEZETA",
-            "precio": 32032.1001,
-            "modificado": false,
+            "precio": 33282.46569999999,
+            "modificado": true,
             "factor": "6",
             "unidad_kilo": "K",
             "peso_promedio": 3.4
         },
         "4": {
             "nombre_articulo": "JAMON NATIVO EMEZETA",
-            "precio": 13041.960799999999,
-            "modificado": false,
+            "precio": 13553.1374,
+            "modificado": true,
             "factor": "3",
             "unidad_kilo": "K",
             "peso_promedio": 5.5
         },
         "5": {
             "nombre_articulo": "FIAMBRE DE JAMON COCIDO GRANDE",
-            "precio": 8771.846599999999,
-            "modificado": false,
+            "precio": 9115.668099999999,
+            "modificado": true,
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 5.0
         },
         "6": {
             "nombre_articulo": "PALETA MINI EMEZETA",
-            "precio": 8348.4797,
-            "modificado": false,
+            "precio": 8674.3569,
+            "modificado": true,
             "factor": "6",
             "unidad_kilo": "K",
             "peso_promedio": 3.5
         },
         "7": {
             "nombre_articulo": "LOMO CANADIENSE EMEZETA",
-            "precio": 15706.1509,
-            "modificado": false,
+            "precio": 16321.7747,
+            "modificado": true,
             "factor": "6",
             "unidad_kilo": "K",
             "peso_promedio": 2.5
         },
         "8": {
             "nombre_articulo": "MILAN LARGO EMEZETA",
-            "precio": 12683.8613,
-            "modificado": false,
+            "precio": 13181.014,
+            "modificado": true,
             "factor": "6",
             "unidad_kilo": "K",
             "peso_promedio": 3.0
         },
         "9": {
             "nombre_articulo": "BASTON EMEZETA",
-            "precio": 14940.7775,
-            "modificado": false,
+            "precio": 16439.7739,
+            "modificado": true,
             "factor": "15",
             "unidad_kilo": "K",
             "peso_promedio": 1.9
         },
         "10": {
             "nombre_articulo": "BONDIOLA EMEZETA",
-            "precio": 23026.1306,
-            "modificado": false,
+            "precio": 24189.1342,
+            "modificado": true,
             "factor": "12",
             "unidad_kilo": "K",
             "peso_promedio": 1.7
         },
         "11": {
             "nombre_articulo": "PANCETA AHUM C/C EMEZETA",
-            "precio": 18347.9439,
-            "modificado": false,
+            "precio": 19061.3115,
+            "modificado": true,
             "factor": "8",
             "unidad_kilo": "K",
             "peso_promedio": 2.5
         },
         "12": {
             "nombre_articulo": "PANCETA TIERNIZADA EMEZETA",
-            "precio": 8745.928399999999,
-            "modificado": false,
+            "precio": 9088.7456,
+            "modificado": true,
             "factor": "9",
             "unidad_kilo": "K",
             "peso_promedio": 2.0
         },
         "13": {
             "nombre_articulo": "PANCETA SALADA EMEZETA",
-            "precio": 19804.2757,
+            "precio": 19979.532099999997,
             "modificado": false,
             "factor": "8",
             "unidad_kilo": "K",
@@ -229,80 +229,80 @@
         },
         "14": {
             "nombre_articulo": "SALCHICHON C/JAMON EMEZETA",
-            "precio": 5699.6687,
-            "modificado": false,
+            "precio": 5922.889499999999,
+            "modificado": true,
             "factor": "7",
             "unidad_kilo": "K",
             "peso_promedio": 3.1
         },
         "15": {
             "nombre_articulo": "SALCHICHON PRIMAVERA EMEZETA",
-            "precio": 5699.6687,
-            "modificado": false,
+            "precio": 5923.0105,
+            "modificado": true,
             "factor": "7",
             "unidad_kilo": "K",
             "peso_promedio": 3.2
         },
         "16": {
             "nombre_articulo": "MORTADELA EMEZETA",
-            "precio": 6367.0442,
-            "modificado": false,
+            "precio": 6616.6067,
+            "modificado": true,
             "factor": "7",
             "unidad_kilo": "K",
             "peso_promedio": 3.2
         },
         "134": {
             "nombre_articulo": "MILANCITO EMEZETA",
-            "precio": 14566.706,
-            "modificado": false,
+            "precio": 15271.6399,
+            "modificado": true,
             "factor": "15",
             "unidad_kilo": "K",
             "peso_promedio": 1.5
         },
         "318": {
             "nombre_articulo": "JAMON BOLON 3783",
-            "precio": 7434.8571,
-            "modificado": false,
+            "precio": 8113.897,
+            "modificado": true,
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 4.0
         },
         "363": {
             "nombre_articulo": "LOMO AHUMADO EMEZETA",
-            "precio": 13440.8978,
-            "modificado": false,
+            "precio": 13967.7318,
+            "modificado": true,
             "factor": "6",
             "unidad_kilo": "K",
             "peso_promedio": 2.1
         },
         "365": {
             "nombre_articulo": "PALETA CUADRADA EMEZETA",
-            "precio": 8348.4797,
-            "modificado": false,
+            "precio": 8674.3569,
+            "modificado": true,
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 4.0
         },
         "395": {
             "nombre_articulo": "PALETA EMEZETA GRANDE",
-            "precio": 7963.5787,
-            "modificado": false,
+            "precio": 8275.7466,
+            "modificado": true,
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 4.3
         },
         "401": {
             "nombre_articulo": "MILAN CORTO MZ",
-            "precio": 12683.8613,
-            "modificado": false,
+            "precio": 13181.014,
+            "modificado": true,
             "factor": "8",
             "unidad_kilo": "K",
             "peso_promedio": 2.1
         },
         "417": {
             "nombre_articulo": "BONDIOLA AL VACIO 1/2 MZ",
-            "precio": 23318.5997,
-            "modificado": false,
+            "precio": 24232.6095,
+            "modificado": true,
             "factor": "20",
             "unidad_kilo": "K",
             "peso_promedio": 1.2
@@ -315,15 +315,23 @@
             "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
-            "peso_promedio": 5.6
+            "peso_promedio": 5.7
         },
         "33": {
             "nombre_articulo": "MORTADELA CAÑON CALCHAQUI",
             "precio": 8616.0228,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 3.5
+        },
+        "34": {
+            "nombre_articulo": "BONDIOLA CALCHAQUI",
+            "precio": 21097.015499999998,
+            "modificado": false,
+            "factor": "1",
+            "unidad_kilo": "K",
+            "peso_promedio": 1.5
         },
         "35": {
             "nombre_articulo": "PANCETA AHUMADA CALCHAQUI",
@@ -352,7 +360,7 @@
         "139": {
             "nombre_articulo": "LEBER CALCHAQUI",
             "precio": 1448.2126999999998,
-            "modificado": true,
+            "modificado": false,
             "factor": "25",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -596,8 +604,8 @@
         "50": {
             "nombre_articulo": "MORTADELA FAM. PALADINI",
             "precio": 4039.585,
-            "modificado": false,
-            "factor": "16",
+            "modificado": true,
+            "factor": "12",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
         },
@@ -616,14 +624,6 @@
             "factor": "24",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
-        },
-        "297": {
-            "nombre_articulo": "JAMON NATURAL L'ABRATTO",
-            "precio": 20168.159,
-            "modificado": false,
-            "factor": "1",
-            "unidad_kilo": "K",
-            "peso_promedio": 5.5
         },
         "340": {
             "nombre_articulo": "VIENA X 6 PALADINI",
@@ -851,6 +851,14 @@
             "unidad_kilo": "K",
             "peso_promedio": 2.2
         },
+        "70": {
+            "nombre_articulo": "QUESO AZUL EMPERADOR",
+            "precio": 0.0,
+            "modificado": false,
+            "factor": "8",
+            "unidad_kilo": "K",
+            "peso_promedio": 0.6
+        },
         "75": {
             "nombre_articulo": "REGGIANO QUESADA",
             "precio": 17830.9714,
@@ -891,6 +899,14 @@
             "unidad_kilo": "K",
             "peso_promedio": 7.5
         },
+        "117": {
+            "nombre_articulo": "GOUDA SABORIZADO QUESADA",
+            "precio": 14150.937899999999,
+            "modificado": true,
+            "factor": "3",
+            "unidad_kilo": "K",
+            "peso_promedio": 3.2
+        },
         "133": {
             "nombre_articulo": "MUZZA BARRA QUESADA",
             "precio": 11006.5956,
@@ -910,7 +926,7 @@
         "147": {
             "nombre_articulo": "QUESO AZUL 1/2 EMPERADOR",
             "precio": 16614.171199999997,
-            "modificado": true,
+            "modificado": false,
             "factor": "8",
             "unidad_kilo": "K",
             "peso_promedio": 1.5
