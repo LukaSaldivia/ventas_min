@@ -1,5 +1,5 @@
 {
-    "FECHA": "15-12-2026",
+    "FECHA": "17-12-2026",
     "Peipo": {
         "1": {
             "nombre_articulo": "PAPA COMUN X 450",
@@ -402,7 +402,7 @@
         "39": {
             "nombre_articulo": "DULCE DE MEMBRILLO",
             "precio": 16298.167599999999,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "U",
             "peso_promedio": 50.0
@@ -410,7 +410,7 @@
         "40": {
             "nombre_articulo": "DULCE DE BATATA",
             "precio": 13796.9645,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "U",
             "peso_promedio": 50.0
@@ -418,7 +418,7 @@
         "41": {
             "nombre_articulo": "DULCE DE BATATA C/CHOC",
             "precio": 13796.9645,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "U",
             "peso_promedio": 500.0
@@ -442,7 +442,7 @@
         "294": {
             "nombre_articulo": "BATATA LATA VLLA.",
             "precio": 18394.6862,
-            "modificado": true,
+            "modificado": false,
             "factor": "4",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -450,7 +450,7 @@
         "295": {
             "nombre_articulo": "BATATA LATA C/CHOC.",
             "precio": 18394.6862,
-            "modificado": true,
+            "modificado": false,
             "factor": "4",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -458,7 +458,7 @@
         "296": {
             "nombre_articulo": "MEMBRILLO LATA",
             "precio": 21691.790999999997,
-            "modificado": true,
+            "modificado": false,
             "factor": "4",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -466,7 +466,7 @@
         "309": {
             "nombre_articulo": "BATATA C/GUINDAS",
             "precio": 31588.4415,
-            "modificado": true,
+            "modificado": false,
             "factor": "4",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -522,7 +522,7 @@
         "500": {
             "nombre_articulo": "BATATA CON CHOC.X 500",
             "precio": 2030.864,
-            "modificado": true,
+            "modificado": false,
             "factor": "12",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -538,7 +538,7 @@
         "514": {
             "nombre_articulo": "MANTECOL C/ALM.X 3.4 KG",
             "precio": 75358.5096,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -570,7 +570,7 @@
         "563": {
             "nombre_articulo": "MEMBRILLO X 500 ESNAOLA",
             "precio": 2422.9403,
-            "modificado": true,
+            "modificado": false,
             "factor": "12",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
