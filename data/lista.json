@@ -1,5 +1,5 @@
 {
-    "FECHA": "23-12-2026",
+    "FECHA": "30-12-2026",
     "Peipo": {
         "1": {
             "nombre_articulo": "PAPA COMUN X 450",
@@ -92,7 +92,7 @@
         "156": {
             "nombre_articulo": "PAPAS PEIPO JAMON SERRANO X 300",
             "precio": 7293.9405,
-            "modificado": true,
+            "modificado": false,
             "factor": "12",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -372,6 +372,14 @@
             "factor": "25",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
+        },
+        "329": {
+            "nombre_articulo": "CHEDDAR FETAS X 192 UNID",
+            "precio": 43524.0025,
+            "modificado": true,
+            "factor": "4",
+            "unidad_kilo": "U",
+            "peso_promedio": 400.0
         },
         "385": {
             "nombre_articulo": "MORTADELA PICCOLA CALCHAQUI",
@@ -798,7 +806,7 @@
         "59": {
             "nombre_articulo": "BARRA QUESADA",
             "precio": 11193.3712,
-            "modificado": true,
+            "modificado": false,
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 4.9
@@ -949,8 +957,8 @@
         },
         "147": {
             "nombre_articulo": "QUESO AZUL 1/2 EMPERADOR",
-            "precio": 16614.171199999997,
-            "modificado": false,
+            "precio": 16757.3989,
+            "modificado": true,
             "factor": "8",
             "unidad_kilo": "K",
             "peso_promedio": 1.5
@@ -979,6 +987,14 @@
             "unidad_kilo": "K",
             "peso_promedio": 6.0
         },
+        "362": {
+            "nombre_articulo": "SALSA CHEDDAR SACHET",
+            "precio": 5946.641799999999,
+            "modificado": true,
+            "factor": "3",
+            "unidad_kilo": "K",
+            "peso_promedio": 4.9
+        },
         "383": {
             "nombre_articulo": "SABORIZADO QUESADA X 700",
             "precio": 15268.99,
@@ -989,8 +1005,8 @@
         },
         "435": {
             "nombre_articulo": "PROVOLETA QUESADA",
-            "precio": 17791.8642,
-            "modificado": false,
+            "precio": 17872.0146,
+            "modificado": true,
             "factor": "3",
             "unidad_kilo": "K",
             "peso_promedio": 5.0
@@ -1091,16 +1107,16 @@
     "Don Luis": {
         "335": {
             "nombre_articulo": "PECHERA DON LUIS",
-            "precio": 16081.5534,
-            "modificado": false,
+            "precio": 17718.3688,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 500.0
         },
         "336": {
             "nombre_articulo": "LONGA CALABRESA DON LUIS",
-            "precio": 16081.5534,
-            "modificado": false,
+            "precio": 17718.3688,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 500.0
